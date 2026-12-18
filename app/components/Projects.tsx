@@ -42,7 +42,7 @@ const Projects = () => {
           <article
             className={`project-card ${project.featured ? "is-featured" : ""}`}
             key={project.title}
-            style={{ "--project-accent": project.accent }}
+            style={{ "--project-accent": project.accent } as React.CSSProperties}
           >
             <div className="project-glow" aria-hidden="true"></div>
 

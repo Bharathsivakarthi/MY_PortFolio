@@ -44,7 +44,7 @@ const Skills = () => {
           <div
             className="skill-group"
             key={group.title}
-            style={{ "--group-accent": group.accent }}
+            style={{ "--group-accent": group.accent } as React.CSSProperties}
           >
             <div className="skill-group-header">
               <span className="skill-icon">{group.icon}</span>
