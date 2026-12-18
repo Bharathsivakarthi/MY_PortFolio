@@ -68,7 +68,7 @@ const Contact = () => {
               href={link.href}
               target={link.href.startsWith("mailto") ? undefined : "_blank"}
               rel="noreferrer"
-              style={{ "--contact-accent": link.accent } as React.CSSProperties}
+              style={{ "--contact-accent": link.accent } as React.CSSProperties  & { "--contact-accent": string } }
             >
               <div className="contact-card-glow" aria-hidden="true"></div>
 
