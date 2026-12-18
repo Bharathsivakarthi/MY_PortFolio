@@ -87,7 +87,7 @@ const Contact = () => {
 
       {/* Bottom strip */}
       <div className="contact-bottom">
-        <span>© {new Date().getFullYear()} Bharath P</span>
+        <span>© 2026 Bharath P</span>
         <span>Built with React · Designed with care</span>
       </div>
     </section>
